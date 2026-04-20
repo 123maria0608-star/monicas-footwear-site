@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CUSTOMIZE ME: Change the page title here -->
+  <title>Monica's Footwear — Bakersfield, CA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==============================
+       NAVIGATION
+  ================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path d="M2 20c3-4 8-7 14-7s10 2 12 5" stroke="#C9A96E" stroke-width="2.5" stroke-linecap="round"/>
+          <ellipse cx="14" cy="22" rx="12" ry="3" fill="#C9A96E" opacity="0.2"/>
+          <path d="M4 18c2-3 5-5 10-5 3 0 6 1 8 3" stroke="#2C2C2C" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="logo-text">
+          <!-- CUSTOMIZE ME: Store name in nav -->
+          <span class="logo-name">Monica's</span>
+          <span class="logo-sub">FOOTWEAR</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 01-8 0"/>
+        </svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#shop" class="mobile-link">Shop</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ==============================
+       CART DRAWER
+  ================================== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout-btn">Checkout <span style="opacity:.6;font-size:.8em">(Demo)</span></button>
+    </div>
+  </aside>
+
+  <!-- ==============================
+       HERO
+  ================================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <!-- CUSTOMIZE ME: Hero eyebrow text -->
+        <p class="eyebrow">Bakersfield's Favorite Shoe Boutique</p>
+        <!-- CUSTOMIZE ME: Main headline -->
+        <h1 class="hero-title">Find Your<br/>Perfect<br/><em>Pair.</em></h1>
+        <!-- CUSTOMIZE ME: Hero subtext -->
+        <p class="hero-sub">Stylish, comfortable shoes for everyday wear — with the friendly service only a local boutique can offer.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-gold">Shop Now</a>
+          <a href="#about" class="btn btn-ghost">Our Story</a>
+        </div>
+        <div class="hero-trust">
+          <div class="stars-row">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star half">★</span>
+          </div>
+          <span class="trust-text">4.3 Stars on Google &nbsp;·&nbsp; Local &amp; Loved</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card hero-card--back"></div>
+        <div class="hero-card hero-card--front">
+          <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80&fit=crop"
+            alt="Stylish footwear"
+            class="hero-img"
+            onerror="this.parentElement.style.background='linear-gradient(135deg,#C9A96E22,#C9A96E44)';this.style.display='none'"
+          />
+        </div>
+        <div class="hero-pill">Vans &amp; More In Store</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       MARQUEE BANNER
+  ================================== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Free Styling Advice</span>
+      <span class="dot">✦</span>
+      <span>New Arrivals Weekly</span>
+      <span class="dot">✦</span>
+      <span>Vans · Sandals · Boots · Accessories</span>
+      <span class="dot">✦</span>
+      <span>Family Owned &amp; Operated</span>
+      <span class="dot">✦</span>
+      <span>Bakersfield, CA</span>
+      <span class="dot">✦</span>
+      <span>Free Styling Advice</span>
+      <span class="dot">✦</span>
+      <span>New Arrivals Weekly</span>
+      <span class="dot">✦</span>
+      <span>Vans · Sandals · Boots · Accessories</span>
+      <span class="dot">✦</span>
+      <span>Family Owned &amp; Operated</span>
+      <span class="dot">✦</span>
+      <span>Bakersfield, CA</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ==============================
+       FEATURED PRODUCTS
+  ================================== -->
+  <section class="section" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">New Arrivals</p>
+        <h2>Featured Styles</h2>
+        <p class="section-sub">Handpicked comfort &amp; style for every occasion</p>
+      </div>
+      <!-- Products are injected by script.js — edit the products array there -->
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       ABOUT
+  ================================== -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <div class="about-img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700&q=80&fit=crop"
+            alt="Inside Monica's Footwear store"
+            class="about-img"
+            onerror="this.src='https://placehold.co/600x500/f0ebe3/8b7355?text=Our+Store'"
+          />
+        </div>
+        <div class="about-float-card">
+          <span class="float-num">4.3★</span>
+          <span class="float-label">Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <p class="eyebrow">Our Story</p>
+        <!-- CUSTOMIZE ME: About heading -->
+        <h2>More Than Just Shoes</h2>
+        <!-- CUSTOMIZE ME: About text -->
+        <p>Monica's Footwear is a local boutique shoe store in the heart of Bakersfield, California. We believe great shoes shouldn't break the bank — they should fit your life, your style, and your budget.</p>
+        <p>From everyday sneakers and Vans to stylish heels and sandals, our carefully curated collection has something for everyone. Walk through our doors and you're not just a customer — you're part of the family.</p>
+
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">Styles In Store</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">Local</span>
+            <span class="stat-label">Family Owned</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">Warm</span>
+            <span class="stat-label">Friendly Service</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-gold">Visit Us Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CONTACT
+  ================================== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Find Us</p>
+        <h2>Visit or Message Us</h2>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-left">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <!-- CUSTOMIZE ME: Store address -->
+              <p>1330 California Ave<br/>Bakersfield, CA 93304</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <!-- CUSTOMIZE ME: Phone number -->
+              <p><a href="tel:6616332094">(661) 633-2094</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Hours</h4>
+              <!-- CUSTOMIZE ME: Store hours -->
+              <p>Mon–Sat: 11 AM – 7 PM<br/>Sun: 12 PM – 5 PM</p>
+            </div>
+          </div>
+
+          <!-- Google Maps Embed — no API key required -->
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps?q=1330+California+Ave,+Bakersfield,+CA+93304&output=embed"
+              width="100%"
+              height="240"
+              style="border:0;"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Monica's Footwear on Google Maps">
+            </iframe>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Name</label>
+              <input type="text" id="fname" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="Shoe availability, sizing, etc." />
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Ask us anything — we love to help!" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Send Message</button>
+          <p class="form-feedback" id="formFeedback"></p>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+  ================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <!-- CUSTOMIZE ME: Footer store name & tagline -->
+        <span class="footer-name">Monica's Footwear</span>
+        <p>Stylish, comfortable shoes for everyday wear.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-bottom">
+        <!-- CUSTOMIZE ME: Footer copyright -->
+        <p>© 2025 Monica's Footwear &nbsp;·&nbsp; 1330 California Ave, Bakersfield, CA</p>
+        <p class="demo-note">✦ Demo mockup site — not yet live</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
